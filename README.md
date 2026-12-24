@@ -87,8 +87,8 @@ self-report useful but biased, and the reconciliation argument came out of that.
 
 Through my own consulting practice I was the CEO's data person at a VC-backed computer vision
 startup, where I found an 80% data loss that every dashboard reported as healthy. Before that I
-spent two years at Geidea, Saudi Arabia's largest payments processor, on its executive strategy
+spent two years at Geidea, a major Saudi payments processor, on its executive strategy
 team, where churn and revenue models behind a retention strategy cut merchant churn from 35% to
-about 10%.
+about 15%.
 
 Syed Ahmed Basharat Ali · sabasharat.ali@gmail.com · basharat.net
